@@ -1,5 +1,5 @@
 // Data always comes from the network; only the app shell is cached for offline startup.
-const CACHE = 'electric-workshop-7d788ca03a84-mx0kybsx';
+const CACHE = 'electric-workshop-31975df6f283-mx0la1tx';
 
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') void self.skipWaiting();
