@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/icon-32.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>Electric Workshop - Cameras &amp; Electrical Ops</title>
+    <script>
+      // Mirrors detectLang() in src/i18n.tsx, one beat earlier: the module bundle has not
+      // run yet, so an Arabic user would otherwise see the shell paint left-to-right first.
+      try {
+        var stored = localStorage.getItem('electric.workshop.lang');
+        var arabic = stored ? stored === 'ar' : ('' + (navigator.language || navigator.languages && navigator.languages[0] || '')).toLowerCase().indexOf('ar') === 0;
+        if (arabic) {
+          document.documentElement.lang = 'ar';
+          document.documentElement.dir = 'rtl';
+        }
+      } catch (e) {
+        /* private mode with localStorage blocked — stay English */
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-C4GpzdVU.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-BokP97Ad.js">
+    <link rel="modulepreload" crossorigin href="./assets/supabase-CelhU-Wa.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BTB9wvmo.css">
+  </head>
+  <body class="bg-slate-100">
+    <div id="root"></div>
+  </body>
+</html>
